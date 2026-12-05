@@ -1,9 +1,9 @@
 from flask import Flask, render_template, request, redirect, session
 import hashlib
 import requests as req
-import os
+import os 
 
-app = Flask(__name__)
+app = Flask(__name__) #app main
 app.secret_key = 'campusx_secret_123'
 
 SUPABASE_URL = os.getenv('SUPABASE_URL')

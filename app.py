@@ -2,6 +2,7 @@ from flask import Flask, render_template, request, redirect, session
 import hashlib
 import requests as req
 import os 
+import pandas
 
 app = Flask(__name__) #app main
 app.secret_key = 'campusx_secret_123'
